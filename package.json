@@ -1,11 +1,14 @@
+
 {
-  "name": "backend",
+  "name": "manzill77-backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "MANZILL77 cab booking backend",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
-  "dev": "nodemon src/server.js"
+    "dev": "nodemon src/server.js",
+    "test": "node --test",
+    "set-admin": "node scripts/set-admin.js"
   },
   "keywords": [],
   "author": "",
